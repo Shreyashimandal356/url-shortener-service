@@ -74,8 +74,3 @@ go run ./cmd/server
 - `BASE_URL` (default `http://localhost:8080`)
 - `DATABASE_URL` (default `postgres://postgres:postgres@localhost:5432/shortener?sslmode=disable`)
 - `HASH_SALT` – add any random string to anonymize IPs for analytics
-
-## Testing
-```bash
-go test ./... -v
-```
